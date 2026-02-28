@@ -1,0 +1,1 @@
+# Konusma-ve-Isaret-Dilini-Metne-Donusturebilen-Akilli-Gozluk
